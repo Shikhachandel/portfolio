@@ -12,6 +12,13 @@ function HomepageContent() {
     <MainContent>
       <ProfileColumn>
         <ProfileImage src={professionalImage} alt="Shikha Chandel" />
+        <SocialLink
+          href="https://community.asprs.org/chapter-ncat/home"
+          target="_blank"
+          rel="noreferrer"
+        >
+          ASPRS Student Chapter President
+        </SocialLink>
       </ProfileColumn>
       <IntroContent>
         <Heading>
@@ -33,6 +40,9 @@ function HomepageContent() {
               <SocialLink href="https://github.com/Shikhachandel" target="_blank" rel="noreferrer">
                 <SocialIcon src={githubLogo} alt="" />
                 GitHub
+              </SocialLink>
+              <SocialLink href="https://drive.google.com/file/d/1ONRpQo-JGq4P8xw4xqBDOHj5CAyor5gl/view?usp=sharing" target="_blank" rel="noreferrer">
+                Resume
               </SocialLink>
             </SocialLinks>
           </HeadingText>

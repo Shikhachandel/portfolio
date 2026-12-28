@@ -3,6 +3,7 @@ import Header from "../../commons/header";
 import EducationContent from "./education";
 import ExperienceContent from "./experience";
 import Publications from "./publications";
+import Certifications from "./certifications";
 // import Expertise from "./expertise";
 import HomepageContent from "./main";
 import { HomepageColumns, Page } from "./style.js";
@@ -17,6 +18,7 @@ function Homepage() {
         <EducationContent />
         <ExperienceContent />
         <Publications />
+        <Certifications />
       </HomepageColumns>
       <Footer />
     </Page>
