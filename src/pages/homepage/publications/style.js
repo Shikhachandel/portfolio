@@ -6,6 +6,7 @@ export const PublicationsContainer = styled.section`
   min-width: 0;
   margin-top: 1rem;
   color: var(--pallet-4);
+  scroll-margin-top: 6rem;
 `;
 
 export const PublicationTimeline = styled.div`
@@ -154,11 +155,19 @@ export const PublicationMeta = styled.div`
   }
 `;
 
+export const PublicationAuthors = styled.p`
+  margin: 0.35rem 0 0;
+  color: var(--pallet-4);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  opacity: 0.8;
+`;
+
 export const PublicationDescription = styled.p`
   margin: 0.65rem 0 0;
   overflow-wrap: anywhere;
   color: var(--pallet-4);
-  font-family: "Nunito", sans-serif;
+  font-family: "Source Sans 3", sans-serif;
   font-size: 0.85rem;
   line-height: 1.45;
   opacity: 0.8;

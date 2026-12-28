@@ -5,7 +5,7 @@ export const Page = styled.div`
   display: block;
 
   .dark & {
-    --homepage-hover-color: #2dd4bf;
+    --homepage-hover-color: #2db8d4;
   }
 `;
 

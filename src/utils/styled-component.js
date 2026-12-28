@@ -112,7 +112,7 @@ export const CollegeContentDetail = styled.div`
 `
 
 export const Sentence = styled.p`
-    font-family: 'Nunito';
+    font-family: 'Source Sans 3', sans-serif;
     font-size: 1.3rem;
     font-weight: 300;
     text-align: justify;

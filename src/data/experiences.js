@@ -15,7 +15,7 @@ const Experiences = [
         "tech_stack": ["Statistics", "Mathematics","Teaching", "Grading", "Proctoring"],
         "description": "As a Graduate Teaching Assistant, I provide academic support to undergraduate students in Mathematics and Statistics courses. My responsibilities include conducting help sessions, grading assignments, and proctoring exams.",
         "links": {
-            "web_url": "https://www.charlotte.edu/",
+            "web_url": "https://www.gemsinstitute.org/",
         },
         "major_contributions": [
             {
@@ -43,12 +43,13 @@ const Experiences = [
                 "web-url": ""
             }
         ],
-        "brief":[
-            "I am beginning my role as a Graduate Teaching Assistant in Fall 2026.My role involves assisting students with coursework, grading, and proctoring exams. I also address queries via email and Zoom."
+        "brief": [
+            "I work as a Graduate Teaching Assistant at North Carolina A&T State University, supporting graduate students in Mathematics and Statistics through coursework assistance, grading, office hours, and examination proctoring."
         ],
         "details": [
-            "I am beginning my role as a <highlight>Graduate Teaching Assistant</highlight> in Fall 2026. My primary responsibilities include conducting office hours to <highlight>assist Masters and PhD.</highlight> students with course-related queries, assignments, projects, grading, and enhancing their conceptual understanding beyond the classroom.",
-            "The course covers fundamental concepts in <highlight>MATHEMATICS and STATISTICS</highlight>. I also provide additional support to students by addressing their queries via email and Zoom meetings.",
+            "As a <highlight>Graduate Teaching Assistant</highlight>, I assist Master's and Ph.D. students with coursework, assignments, and projects, helping them strengthen their conceptual understanding and analytical skills.",
+            "My responsibilities include conducting office hours, grading assignments, proctoring examinations, and providing constructive feedback to students.",
+            "The course focuses on fundamental concepts in <highlight>Mathematics and Statistics</highlight>. I also provide individualized academic support by addressing student queries through email, Zoom meetings, and in-person discussions."
         ]
     },
     {
@@ -62,11 +63,11 @@ const Experiences = [
         "tech_stack": ["Remote Sensing", "Artificial Intelligence", "Photogrammetry", "ArcGIS Pro"],
         "description": "As a Graduate Research Assistant at the GEMs Lab under Dr. Leila Hashemi-Beni, I conduct research in Remote Sensing, Artificial Intelligence, and Computer Vision. My work focuses on disaster assessment using spatial and frequency analysis, contributing to a conference paper accepted at IGARSS 2026.",
         "links": {
-            "web_url": "https://www.charlotte.edu/",
+            "web_url": "https://www.gemsinstitute.org/",
         },
         "major_contributions": [
             {
-                "title": "Grading",
+                "title": "Paper Publishing",
                 "desc": "",
                 "start_date": "",
                 "end_date": "",
@@ -74,7 +75,7 @@ const Experiences = [
                 "web-url": "",
             },
             {
-                "title": "Doubt Solving",
+                "title": "Research Contributions",
                 "desc": "",
                 "start_date": "",
                 "end_date": "",
@@ -82,7 +83,7 @@ const Experiences = [
                 "web-url": ""
             },
             {
-                "title": "Proctoring",
+                "title": "Conference Presentation",
                 "desc": "",
                 "start_date": "",
                 "end_date": "",
@@ -90,12 +91,13 @@ const Experiences = [
                 "web-url": ""
             }
         ],
-        "brief":[
-            "I am beginning my role as a Graduate Teaching Assistant in Fall 2026. My role involves assisting students with coursework, grading, and proctoring exams. I also address queries via email and Zoom."
+        "brief": [
+            "I work as a Graduate Research Assistant at North Carolina A&T State University, focusing on Artificial Intelligence, Computer Vision, Deep Learning, and Remote Sensing for disaster assessment and geospatial applications."
         ],
         "details": [
-            "I am beginning my role as a <highlight>Graduate Teaching Assistant</highlight> under <highlight>Prof. Dr. Dewan Ahmed</highlight> in Fall 2026, after having completed the same course as a student in Spring 2023. My primary responsibilities include conducting office hours to <highlight>assist Masters and PhD.</highlight> students with course-related queries, assignments, projects, grading, and enhancing their conceptual understanding beyond the classroom.",
-            "The course covers fundamental concepts in <highlight>MATHEMATICS and STATISTICS</highlight>. I also provide additional support to students by addressing their queries via email and Zoom meetings.",
+            "As a <highlight>Graduate Research Assistant</highlight> at the <highlight>Geospatial and Environmental Management Solutions (GEMS) Lab</highlight> under <highlight>Dr. Leila Hashemi-Beni</highlight>, my research focuses on developing AI-driven methodologies for satellite imagery analysis, building localization, and post-disaster assessment.",
+            "My responsibilities include developing end-to-end machine learning pipelines, fine-tuning foundation models, conducting comparative experiments and ablation studies, and evaluating model performance using large-scale remote sensing datasets.",
+            "I work extensively with <highlight>Python, PyTorch, Hugging Face Transformers, Segment Anything Model (SAM), SegFormer, Computer Vision, and Geospatial Data Analysis</highlight>. I also contribute to scientific publications, research presentations, and interdisciplinary research projects."
         ]
     },
     {

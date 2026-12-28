@@ -21,18 +21,20 @@ export const TitleDiv = styled.div`
     min-width: 0;
 
     @media ${device.mobileL} {
-        flex-direction: column;
         align-items: flex-start;
     }
 `
 export const ProjectHeading = styled.div`
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 0.75rem;
+    flex: 1 1 auto;
     min-width: 0;
 `
 export const Title = styled.h1`
+    flex: 1 1 auto;
+    min-width: 0;
     margin: 0;
     margin-bottom: 0.2rem;
     overflow-wrap: anywhere;
@@ -41,6 +43,7 @@ export const Title = styled.h1`
 export const ProjectActions = styled.div`
     display: flex;
     flex-wrap: wrap;
+    flex: 0 0 auto;
     gap: 0.5rem;
 `
 export const ProjectAction = styled.a`
@@ -64,8 +67,8 @@ export const ProjectAction = styled.a`
 `
 
 export const WorkDuration = styled.div`
-    overflow-wrap: anywhere;
-    word-break: break-word;
+    flex: 0 0 auto;
+    white-space: nowrap;
 `
 
 export const SkillsDiv = styled.div`
@@ -92,7 +95,7 @@ export const Skill = styled.li`
 `
 
 export const Brief = styled.div`
-    font-family: 'Nunito';
+    font-family: 'Source Sans 3', sans-serif;
     padding-bottom: 0.7rem;
 `
 

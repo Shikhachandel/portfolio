@@ -67,7 +67,7 @@ export const ExperienceTitle = styled.div`
 export const ExperienceDescprition = styled.div`
     color: var(--pallet-4);
     padding-bottom: 1rem;
-    font-family: Nunito;
+    font-family: 'Source Sans 3', sans-serif;
     font-weight: 200;
     
     @media ${device.mobileL} {

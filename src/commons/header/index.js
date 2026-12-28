@@ -39,11 +39,11 @@ function Header({ hideLogo }) {
     document.body.className = view;
   }, [view])
 
-  const LiComponent = (navgation, to) => {
+  const LiComponent = (navigation, to) => {
     return (
-      <LI>
+      <LI key={to}>
         <NavigationLink to={to}>
-          {navgation}
+          {navigation}
         </NavigationLink>
       </LI>
     )
@@ -58,7 +58,7 @@ function Header({ hideLogo }) {
           {LiComponent('Home', '/')}
           {LiComponent('Education', '/educations')}
           {LiComponent('Experience', '/experiences')}
-          {LiComponent('Project', '/projects')}
+          {LiComponent('Projects', '/projects')}
         </UL>
       </Nav>
 

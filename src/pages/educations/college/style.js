@@ -99,7 +99,7 @@ export const Skill = styled.li`
 `
 
 export const Brief = styled.div`
-    font-family: 'Nunito';
+    font-family: 'Source Sans 3', sans-serif;
     padding-bottom: 0.7rem;
 `
 

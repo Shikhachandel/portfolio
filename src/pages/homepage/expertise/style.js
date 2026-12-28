@@ -111,18 +111,18 @@ export const GithubCard = styled.div`
     padding: 1.5rem;
     text-align: center;
 
-    border: 3px solid var(--pallet-2);
-    background: var(--pallet-2);
+    border: 3px solid var(--pallet-1);
+    background: var(--pallet-1);
     color: var(--pallet-4);
 
     border-radius: 1.5rem;
-    box-shadow: 2px 2px 10px var(--pallet-3);
+    box-shadow: none;
 
     transition: all 0.3s ease;
 
     &:hover {
         transform: translateY(-8px);
-        box-shadow: 4px 4px 15px var(--pallet-3);
+        box-shadow: none;
     }
 `;
 

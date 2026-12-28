@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 import HomepageTitle from "../../../components/homepage-titles";
 import PublicationData from "../../../data/publications";
 import {
@@ -11,6 +13,7 @@ import {
   PublicationMarker,
   PublicationContent,
   PublicationMeta,
+  PublicationAuthors,
   PublicationTitle,
   PublicationDescription,
   PublicationLinks,
@@ -18,8 +21,16 @@ import {
 } from "./style";
 
 function Publications() {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash === "#publications") {
+      document.getElementById("publications")?.scrollIntoView();
+    }
+  }, [location.hash]);
+
   return (
-    <PublicationsContainer>
+    <PublicationsContainer id="publications">
       <HomepageTitle title="Publications" />
       <PublicationTimeline>
         {PublicationData.map((publication) => (
@@ -34,6 +45,7 @@ function Publications() {
             <PublicationContent>
               <PublicationTitle>{publication.title}</PublicationTitle>
               <PublicationMeta>{publication.type}</PublicationMeta>
+              <PublicationAuthors>{publication.authors}</PublicationAuthors>
               <PublicationDescription>
                 {publication.description}
               </PublicationDescription>
@@ -46,7 +58,7 @@ function Publications() {
                   )}
                   {publication.links.web_url && (
                     <PublicationLink href={publication.links.web_url} target="_blank" rel="noreferrer">
-                      Publication
+                      Paper (arXiv)
                     </PublicationLink>
                   )}
                 </PublicationLinks>

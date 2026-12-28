@@ -1,21 +1,20 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400&family=Roboto:wght@500;800&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@200&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:wght@500;600;700&display=swap');
 
 .dark {
     --pallet-1: #393939;
     --pallet-2: #5E5E5E;
-    --pallet-3: #2dd4bf;
-    --pallet-3-hover: #5eead4;
-    --pallet-3-light-surface: #2dd4bf;
+    --pallet-3: #2db8d4;
+    --pallet-3-hover: #5ed4e8;
+    --pallet-3-light-surface: #2db8d4;
     --pallet-4: #dfe1fc;
 }
 
 .light {
     --pallet-1: #F4F4F2;
     --pallet-2: #E8E8E8;
-    --pallet-3: #5C8A7F;
-    --pallet-3-hover: #9c3380;
-    --pallet-3-light-surface: #323d99;
+    --pallet-3: #43899c;
+    --pallet-3-hover: #58a9bf;
+    --pallet-3-light-surface: #327f99;
     --pallet-4: #31087a;
 }
 

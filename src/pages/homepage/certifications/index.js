@@ -5,7 +5,7 @@ import CertificationData from "../../../data/certifications";
 function Certifications() {
   return (
     <CertificationsContainer>
-      <HomepageTitle title="Certifications" />
+      <HomepageTitle title="Honors & Leadership" />
       <CertificateList>
         {CertificationData.map((certificate) => (
           <li key={certificate.file || certificate.title}>

@@ -38,7 +38,7 @@ const College = ({ college }) => {
                 </CollegeDuration>
             </TitleDiv>
             <CollegeGrade>
-                    {college.college_grade}
+                    {college.grade}
             </CollegeGrade>
 
             <Brief>

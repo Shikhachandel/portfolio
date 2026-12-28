@@ -1,21 +1,22 @@
 import HomepageTitle from "../../../components/homepage-titles";
 import ProjectData from "../../../data/projects"
-import { ProjectsContainer, ProjectsGrid } from "./style";
+import { ProjectsContainer, ProjectsGrid, ViewAllLink } from "./style";
 import ProjectBox from "../../../components/project-box";
 
 function Projects() {
     return (
         <ProjectsContainer>
-            <HomepageTitle title='Project' />
-            {<ProjectsGrid>
-                {ProjectData.map((project, index) => (
+            <HomepageTitle title='Selected Research & Technical Projects' />
+            <ProjectsGrid>
+                {ProjectData.slice(0, 4).map((project, index) => (
                     <ProjectBox
                         project={project}
                         index={index}
                         key={`project_${index}`}
                     />
                 ))}
-            </ProjectsGrid>}
+            </ProjectsGrid>
+            <ViewAllLink href="/projects">View all projects →</ViewAllLink>
         </ProjectsContainer>
     )
 };

@@ -25,10 +25,13 @@ function AboutContent() {
     <PageContainer>
       <AboutContainer>
         <H1>Shikha Virender Chandel</H1>
-        <H2>AI Engineer</H2>
+        <H2>Ph.D. Student · Applied Science and Technology</H2>
 
         <Contacts>
           <ContactLink href={`mailto:${email}`}>{email}</ContactLink>
+          <ContactLink href="https://www.gemsinstitute.org/" target="_blank" rel="noreferrer">
+            GEMS Lab
+          </ContactLink>
           <LogoIcon href="https://github.com/Shikhachandel" target="_blank" rel="noreferrer">
             <LogoImgButton
               $theme={themeControl[cookies.view]}
@@ -54,17 +57,16 @@ function AboutContent() {
 
         <BioBox>
           <p>
-            I am an AI Engineer and Full Stack Developer focused on building intelligent,
-            scalable systems. I completed my Master's in Computer Science at UNC Charlotte
-            in May 2025 and am now pursuing my Ph.D. in Applied Science and Technology at
-            NC A&T State University, where my research centers on Artificial Intelligence,
-            Remote Sensing, and Computer Vision.
+            Hi, I'm <strong>Shikha Chandel</strong>, an AI Researcher, AI Engineer, and Ph.D. student at North Carolina A&amp;T State University, working at the intersection of Artificial Intelligence, Computer Vision, Remote Sensing, and Geospatial Science.
           </p>
           <p>
-            My experience spans AI research, backend engineering, full-stack development,
-            RESTful APIs, Golang microservices, CI/CD pipelines, and large-scale background
-            processing systems. I enjoy turning complex ideas into reliable, user-focused
-            products and applying AI to real-world problems with measurable impact.
+            My research explores deep learning and foundation models for satellite imagery analysis, disaster assessment, and environmental monitoring. I am particularly interested in developing intelligent solutions that address real-world challenges through AI-driven geospatial research.
+          </p>
+          <p>
+            Beyond my research, I bring industry experience in software engineering and technical expertise in Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Machine Learning, Deep Learning, data engineering, MLOps, and full-stack development.
+          </p>
+          <p>
+            I enjoy bridging the gap between research and engineering by transforming complex ideas into practical, scalable, and impactful solutions.
           </p>
         </BioBox>
       </AboutContainer>

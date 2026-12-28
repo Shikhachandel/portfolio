@@ -7,7 +7,7 @@ export const TitleDiv = styled.div`
 
 export const ProjectTitle = styled.h1`
     text-align: center;
-    font-family: 'Roboto';
+    font-family: 'Source Serif 4', serif;
     font-weight: 700;
     font-size: 2rem;
     color: var(--pallet-4);

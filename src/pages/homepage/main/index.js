@@ -24,10 +24,10 @@ function HomepageContent() {
         <Heading>
           <HeadingText>
             <HeadingSubtitle>
-              <strong>Shikha Virender Chandel - (AI Engineer &amp; Ph.D. Researcher)</strong>
+              <strong>AI Researcher | Ph.D. Student | AI/ML Engineer | Geospatial Intelligence</strong>
             </HeadingSubtitle>
             <HeadingTitle>
-              Turning AI research into practical applications
+              Bridging Artificial Intelligence, Geospatial Science, and Software Engineering to solve real-world challenges.
             </HeadingTitle>
             <SocialLinks aria-label="Contact links">
               <SocialLink href="https://www.linkedin.com/in/shikhachandel/" target="_blank" rel="noreferrer">
@@ -35,35 +35,25 @@ function HomepageContent() {
                 LinkedIn
               </SocialLink>
               <SocialLink href="mailto:svchandel@aggies.ncat.edu">
-                Gmail
+                Email
               </SocialLink>
               <SocialLink href="https://github.com/Shikhachandel" target="_blank" rel="noreferrer">
                 <SocialIcon src={githubLogo} alt="" />
                 GitHub
               </SocialLink>
-              <SocialLink href="https://drive.google.com/file/d/1ONRpQo-JGq4P8xw4xqBDOHj5CAyor5gl/view?usp=sharing" target="_blank" rel="noreferrer">
-                Resume
+              <SocialLink href={`${process.env.PUBLIC_URL}/Resume.pdf`} target="_blank" rel="noreferrer">
+                Curriculum Vitae
               </SocialLink>
             </SocialLinks>
           </HeadingText>
         </Heading>
         <Description>
-          I'm <HighlightContent>Shikha Chandel</HighlightContent>, an AI Engineer
-          and Full Stack Developer specializing in
-          Large Language Models (LLMs), Retrieval-Augmented Generation (RAG),
-          Machine Learning, Deep Learning, Computer Vision, and scalable software
-          development.<br />
-          My experience combines AI research, Remote Sensing data, backend
-          engineering, and full-stack
-          development to create applications that are
-          efficient, reliable, and user-focused. Whether it's designing AI-powered
-          assistants, building recommendation systems, or
-          developing enterprise-grade applications, I enjoy turning ideas into
-          impactful products.<br />
-          Currently, I'm focused on exploring the future of AI-driven applications
-          with Remote Sensing while continuously expanding
-          my expertise in software engineering, cloud technologies, and intelligent
-          automation.
+          <p>
+            Hi, I'm Shikha Chandel, an <strong>AI Researcher, AI Engineer, and Ph.D. student at North Carolina A&amp;T State University</strong>, working at the intersection of Artificial Intelligence, Computer Vision, Remote Sensing, and Geospatial Science. My research focuses on leveraging deep learning and foundation models for satellite imagery analysis, disaster assessment, and environmental monitoring.
+          </p>
+          <p>
+            I bring industry experience in software engineering and technical expertise in LLMs, RAG, Machine Learning, Deep Learning, Data Engineering, MLOps, and Full-Stack Development. I am passionate about bridging the gap between AI research and software engineering to develop practical, scalable, and impactful solutions for real-world challenges.
+          </p>
         </Description>
       </IntroContent>
     </MainContent>

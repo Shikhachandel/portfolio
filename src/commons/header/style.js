@@ -67,19 +67,13 @@ export const NavigationLink = styled(NavLink)`
     position: relative;
     border: none;
     cursor: pointer;
-    &::after {
-        content: "";
-        position: absolute;
-        bottom: 0;
-        left: 0;
-        width: 0;
-        height: 2px;
-        background-color: var(--pallet-3);
-        transition: width 0.3s ease-in-out;
-    };
-    &:hover::after {
-        width: 120%;
-    };
+    transition: color 0.25s ease, text-shadow 0.25s ease;
+
+    &:hover,
+    &.active {
+        color: var(--pallet-3);
+        text-shadow: 0 0 8px color-mix(in srgb, var(--pallet-3) 35%, transparent);
+    }
 
     @media ${device.tabletS} {
         font-size: 2rem;

@@ -83,8 +83,8 @@ export const BioBox = styled.div`
     border-radius: 8px;
     background: color-mix(in srgb, var(--pallet-2) 82%, var(--pallet-4) 18%);
     box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
-    text-align: left;
-    font-family: 'Nunito', sans-serif;
+    text-align: justify;
+    font-family: 'Source Sans 3', sans-serif;
     font-size: 1.15rem;
     font-weight: 400;
     line-height: 1.7;
