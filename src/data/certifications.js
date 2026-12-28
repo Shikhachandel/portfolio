@@ -1,5 +1,3 @@
-import WordPressCertificate from "../icons/Wordpress Coursera.pdf";
-import ShikhaCertificate from "../icons/chandel shikha certi.pdf";
 import NITManipurCertificate from "../icons/NITManipurrank99.pdf";
 import QiskitHackathonCertificate from "../icons/IBM Qiskit Hackathon Winner.pdf";
 import AGUResearchPosterCertificate from "../icons/AGU Research Poster Presentation.pdf";
