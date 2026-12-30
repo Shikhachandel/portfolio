@@ -5,6 +5,7 @@ import ExperienceContent from "./experience";
 import Publications from "./publications";
 import Certifications from "./certifications";
 import Projects from "./projects";
+import Affiliations from "./affiliations";
 // import Expertise from "./expertise";
 import HomepageContent from "./main";
 import { HomepageColumns, Page } from "./style.js";
@@ -24,6 +25,7 @@ function Homepage() {
         <ExperienceContent />
         <Certifications />
       </HomepageColumns>
+      <Affiliations />
       <Footer />
     </Page>
   );

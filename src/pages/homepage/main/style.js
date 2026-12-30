@@ -105,7 +105,7 @@ export const SocialLinks = styled.nav`
     align-items: center;
     flex-wrap: wrap;
     gap: 0.8rem;
-    margin: 1.25rem auto 0;
+    margin: 0 auto;
 `
 
 export const SocialLink = styled.a`
@@ -132,6 +132,13 @@ export const SocialIcon = styled.img`
     width: 20px;
     height: 20px;
     object-fit: contain;
+`
+
+export const SocialVector = styled.svg`
+    width: 20px;
+    height: 20px;
+    flex: 0 0 auto;
+    display: block;
 `
 
 export const Description = styled.div`
