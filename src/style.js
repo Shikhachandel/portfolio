@@ -25,6 +25,10 @@ export const GlobalStyle = createGlobalStyle`
     background: var(--pallet-2)
   }
 
+  .light p {
+    color: #000;
+  }
+
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Source Serif 4', serif;
   }
